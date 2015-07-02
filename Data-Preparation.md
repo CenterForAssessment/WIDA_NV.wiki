@@ -1,4 +1,4 @@
 Data preparation involves taking data provided by the Nevada Department of Education and producing a .Rdata file that will be subsequently analyzed in Step 2. This process is carried
 out annually as new data becomes available from the state assessment program. Links to the annual data preparation scripts and accompany documentation are provided as follows:
 
-* [Data Preparation 2015](https://github.com/CenterForAssessment/WIDA_MI/wiki/Data-Preparation-2015)
+* [Data Preparation 2015](https://github.com/CenterForAssessment/WIDA_MI/wiki/Data-Preparation-2015.md)
