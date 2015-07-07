@@ -56,7 +56,6 @@ The base data file provided by Nevada Department of Education for SGP analyses `
 |Field|Description|Type|
 |-----|-----------|----|
 |ID|Unique student identification number.|Character|
-|Assessment|MI-Access, 2013 and prior, or WIDA, 2014 and later.|Character|
 |CONTENT_AREA|Content area of assessment. READING for all students.|Character|
 |YEAR|The year associated with the assessment. For example, 2014.|Character|
 |GRADE|The grade level associated with the assessment. Currently 0 to 12.|Character|
